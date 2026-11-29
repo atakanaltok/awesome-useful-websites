@@ -1646,6 +1646,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Vim Awesome](https://vimawesome.com/) - Search through listed Vim plugins
 - [Vim Adventures](https://vim-adventures.com/) - An interactive game designed to teach users the fundamentals of the Vim text editor through engaging puzzles and challenges.
 - [Vimified](https://www.vimified.com/) - Platform for learning and practicing Vim, a free and open-source, screen-based text editor program.
+- [VimNinja](https://www.vimninja.com/) - Learn Vim by typing it: short hands-on lessons in a real Vim editor in the browser, plus a daily Vim golf puzzle and vimtutor online.
 
 ### Git
 
