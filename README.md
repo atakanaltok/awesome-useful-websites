@@ -287,6 +287,7 @@ Each website is included only once. Some websites can fall into multiple categor
 
 ### Comparison
 
+- [RetireGrowth](https://retiregrowth.com/) - Free transparent Coast FIRE, Lean FIRE, and 401(k) retirement calculators with audited compounding formulas.
 - [Social Media Messaging Apps Comparison](https://docs.google.com/spreadsheets/d/1-UlA4-tslROBDS9IqHalWVztqZo7uxlCeKPQ-8uoFOU/edit#gid=0) - Detailed comparison and analysis of social media messaging apps.
 - [DxOMark](https://www.dxomark.com/category/smartphone-reviews/) - Scientific tests and data on smartphones, sensors, lenses, and speakers.
 - [TechSpecs Compare Phones](https://techspecs.io/vs/) - Compare specifications of phones.
