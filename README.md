@@ -2088,6 +2088,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [10FastFingers](https://10fastfingers.com/typing-test/english) - Typing test platform to measure typing speed and accuracy in English.
 - [TypingClub](https://www.typingclub.com/) - Platform providing interactive typing lessons and games to improve typing skills.
 - [Typing.com](https://www.typing.com/) - Online resource offering typing lessons, games, and tests for learners of all levels.
+- [TypingTest.one](https://typingtest.one/) - Free typing test (1, 3 or 5 minutes) with typing lessons, practice drills for your weakest keys and a free certificate, no sign-up.
 
 #### Keyboard Shortcuts
 
