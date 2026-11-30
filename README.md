@@ -297,6 +297,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [This vs That](https://thisvsthat.io/) - Type in two things to compare them to each other.
 - [Secure Messaging Apps Comparison](https://www.securemessagingapps.com/) - A comparison platform for secure messaging apps.
 - [RTINGS](https://www.rtings.com/) - Provides in-depth reviews and comparisons of audio and visual equipment, including TVs, monitors, headphones, and soundbars, with detailed testing and ratings.
+- [Play Size Comparison](https://playsizecomparison.com/) - Interactive 3D real-scale visual comparison tool for human height charts, ships, landmarks, animals, and planets with offline PNG export.
 
 ### File
 
