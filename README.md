@@ -1838,6 +1838,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [BitwiseCMD](https://bitwisecmd.com/) - Online bitwise operations and conversions.
 - [Commands.dev](https://www.commands.dev/?ref=producthunt) - Searchable, templated catalog of popular terminal commands curated from across the internet.
 - [SourceForge](https://sourceforge.net/) - Web-based service that allows you to compare, download and develop open source and business software.
+- [TopMac](https://topmac.app/) - Hand-curated directory of macOS apps, browsable by category, with pricing labels and Homebrew install counts.
 
 ### Snippets
 
