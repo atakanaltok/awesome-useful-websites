@@ -574,6 +574,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Spottr](https://spottr.vercel.app/login) - View your Spotify stats.
 - [Playlist Mutator](https://playlistmutator.com/) - Mutate existing playlists in React.
 - [TuneMyMusic](https://www.tunemymusic.com/) - Transfer playlists between music services.
+- [SoundBench](https://soundbench.net/) - Free in-browser audio tools: convert formats, trim, remove vocals, change pitch and speed, and check whether a FLAC file is really lossless. No upload or account.
 
 ## Movies and Series
 
