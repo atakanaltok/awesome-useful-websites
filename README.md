@@ -480,6 +480,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Sleep Calculator App](https://sleepcalculatorapp.com/) - Find Your Ideal Sleep and Wake Time.
 - [Sleep Cyclecalc App](http://sleepcyclecalcapp.com/) - Find Your Best Sleep Schedule
 - [Sleep Time Calculator](https://www.sleeptimecalculator.org/) - Find Your Perfect Sleep Time
+- [SleepCalcPro](https://sleepcalcpro.com/) - Free sleep timing calculators for bedtime, wake-up time, sleep cycles, naps, sleep debt, sleep efficiency, and sleep by age, based on 90-minute sleep cycles, with no signup required.
 
 ### Air Quality
 
