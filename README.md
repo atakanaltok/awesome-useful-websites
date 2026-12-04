@@ -433,6 +433,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Welcome to My Garden](https://welcometomygarden.org/) - A non-profit network offering free camping spots in private gardens for slow travelers.
 - [Warmshowers](https://www.warmshowers.org/) - A community of bicycle tourists and hosts supporting them during their journeys.
 - [Slowby](https://www.slowby.travel/) - A platform offering highly-curated slow travel trips for a unique travel experience.
+- [getgiffgaff UK SIM Tools](https://getgiffgaff.com/en/tools/) - Seven free, zero-login browser utilities for UK SIM users abroad, including a 5th-month keep-number .ics calendar reminder, roaming cost calculator, 24-model eSIM compatibility checker, UK postcode validator, and disconnection risk diagnostic.
 
 ### Globetrotting
 
