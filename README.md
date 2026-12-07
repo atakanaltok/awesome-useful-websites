@@ -834,6 +834,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Material Design](https://m3.material.io/) - Design system by Google for building high-quality digital experiences for Android, iOS, Flutter, and the web.
 - [Rasterizer.io](https://rasterizer.io/) - Tool for creating dynamic images.
 - [Jitter.Video](https://jitter.video/) ($) - A simple animation tool on the web.
+- [Kling AI](https://kling.ai/) ($) - AI video and image generation studio on the web with text-to-video, image-to-video, and motion control.
 - [Polotno Studio](https://studio.polotno.com/) - Web application for creating graphical designs without sign-ups and ads, a free alternative to Canva.
 - [BitBof](https://bitbof.com/) - Free painting and sketching apps.
 - [Sumo](https://sumo.app/) - Drawing tool and image editor.
