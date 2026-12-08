@@ -277,6 +277,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [FontGenerator.design](https://fontgenerator.design/) - Unicode-based text generator for bold, fancy, and other font-like effects.
 - [GlitchText.cool](https://glitchtext.cool/)- Unicode glitch/Zalgo text generator with adjustable distortion.
 - [Share Text Online With Link](https://share-text.org/) - Share Text Online With Link and QR Code
+- [FontQuill](https://fontquill.com/) - Unicode fancy text generator with live previews for Instagram, Discord and other profiles, plus bio character counts.
 
 ### Automating browser
 
