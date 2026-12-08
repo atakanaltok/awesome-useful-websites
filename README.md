@@ -538,6 +538,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Audd.io](https://audd.io/) - Recognize music or what's playing from sound or streams.
 - [Music-Map](https://www.music-map.com/) - Discover similar music based on your preferences.
 - [Commercial Tunage](https://www.commercialtunage.com/) - Identify songs featured in commercials.
+- [zig~zag](https://www.zig-zag.fm/) - Discover music by navigating a map of over 3 million releases from the Discogs catalogue, laid out by similarity and coloured by style, so neighbouring styles sit next to each other. Play what you land on, and get weekly personalised playlists. Free account required.
 
 ### Free Music
 
