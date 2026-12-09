@@ -266,6 +266,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Word Counter](https://freecodetools.org/word-counter/) - Word counter.
 - [Text Faces](https://textfac.es/) - Write Unicode faces.
 - [Title Case](https://titlecase.com/) - Convert a text into all kinds of cases.
+- [Morse Code Translator](https://translatorcodemorse.com/) - Translate text to Morse code and Morse code back to text, with audio playback and an alphabet chart.
 - [Fancy Text Generator](https://lingojam.com/FancyTextGenerator) - Convert a text into all kinds of fonts.
 - [Calligraphr](https://www.calligraphr.com/en/) - Transform your handwriting or calligraphy into a font.
 - [Dongerlist](https://dongerlist.com/) (!) - Set of Unicode characters assembled to form a text emoticon.
