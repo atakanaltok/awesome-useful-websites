@@ -307,6 +307,8 @@ Each website is included only once. Some websites can fall into multiple categor
 
 ### Visual
 
+- [Make A Recap](https://makearecap.com/instagram-recap-template) - Free browser-based beat-synced photo recap slideshow and 9:16 Instagram Reel template maker with no account or watermark.
+
 - [Unscreen](https://www.unscreen.com/) - Remove video background automatically and for free.
 - [Remove.bg](https://www.remove.bg/) - Remove image background automatically and for free.
 - [Foco Clipping](https://www.fococlipping.com/) - Remove image background.
