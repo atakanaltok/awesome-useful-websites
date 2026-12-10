@@ -1060,6 +1060,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [MIT Classics](https://classics.mit.edu/) - Select from a list of 441 works of classical literature by 59 different authors.
 - [Goodreads Free eBooks](https://www.goodreads.com/ebooks?sort=readable) - Free books available on Goodreads.
 - [Lit2Go](https://etc.usf.edu/lit2go/) - A free online collection of stories and poems in audiobook format (Mp3).
+- [Library of Alexandria](https://libraryofalexandria.com) - 200,000+ classic books to read and listen to, in 25 languages, with a free preview of every book and a free trial.
 - [Booksc](https://booksc.org/) - World's largest scientific articles store with 70,000,000+ free articles.
 - [IntechOpen](https://www.intechopen.com/books) - Read, share, and download more than 5,800 peer-reviewed Open Access books.
 - [FreeTechBooks](https://www.freetechbooks.com/) - A database of free/open access online computer science books, textbooks, and lecture notes.
