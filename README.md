@@ -304,6 +304,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Keybase](https://keybase.io/) - End-to-end encrypted secure messaging and file-sharing.
 - [MediaFire](https://www.mediafire.com/) - File storage and sharing platform (with subscription options).
 - [Zippyshare](https://www.zippyshare.com/) - File-sharing service with no sign-up required, no download limits, free, and unlimited disk space.
+- [Open Doc Tools](https://opendoctools.com/) - Free PDF, image and document tools (merge, split, compress, convert, sign, OCR) with no sign-up; most of them run entirely in the browser, so files are not uploaded.
 
 ### Visual
 
