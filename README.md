@@ -383,6 +383,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [News in Levels](https://www.newsinlevels.com/) - World news tailored for students of English.
 - [Pink Trombone](https://dood.al/pinktrombone/) - Interactive simulation of the human mouth and its sounds using an animated voicebox.
 - [Japanese Wiki Corpus](https://www.japanese-wiki-corpus.org/) - Resource generated from the Japanese-English Bilingual Corpus of Wikipedia's Kyoto Articles.
+- [JLPT Read](https://jlptread.com/jlpt-reading) - Graded Japanese reading library (JLPT N5–N1) with spoken audio, toggleable furigana, tap-to-lookup vocabulary, kanji stroke-order charts, and printable PDF worksheets.
 - [Latin Phrases](https://latin-phrases.co.uk/) - Reference to look up translations of Latin phrases.
 - [Prismatext](https://prismatext.com/) - Blend the most useful foreign words and phrases into your favorite novels and stories.
 - [Ponly](https://ponly.com/about/) - Website with fun and humorous content and jokes.
