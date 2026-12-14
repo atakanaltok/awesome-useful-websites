@@ -981,6 +981,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [eMathHelp Linear Algebra Calculator](https://www.emathhelp.net/en/calculators/linear-algebra/) - Online calculator for linear algebra calculations.
 - [Online Math School](https://onlinemschool.com/math/assistance/) - Platform providing math assistance with various calculators and resources.
 - [Percentage Calculator](https://www.percentofpercentcalculator.com) - A simple, interactive tool for calculating percentages quickly and accurately.
+- [PanotiTools](https://www.panotitools.com/) - Free collection of 63 online calculators, PDF tools and converters for finance, health, construction and everyday tasks, no sign-up required.
 
 ### MOOC (Massive Open Online Courses)
 
