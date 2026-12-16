@@ -753,6 +753,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Remote Starter Kit](https://www.remotestarterkit.com/) - The ultimate list of tools and processes for remote teams.
 - [Fiverr](https://www.fiverr.com/) - Find the perfect freelance services for your business.
 - [Upwork](https://www.upwork.com/) - Hire freelancers and get freelancers jobs online.
+- [Free Quote & Estimate Maker](https://janice799.github.io/janice-studio-tools/quote-maker/) - Free browser-based quote maker for freelancers: line items, discount and tax calculate live, then print or save as PDF. No sign-up.
 
 ### Portfolio / CV / Resume
 
