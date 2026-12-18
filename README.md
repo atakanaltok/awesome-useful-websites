@@ -1727,6 +1727,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Kill the Newsletter](https://kill-the-newsletter.com/) - Transform email newsletters into Atom feeds for easier consumption.
 - [Dead Man's Switch](https://www.deadmansswitch.net/) - A service that sends your emails to your designated recipients if you don't interact with it within a specified timeframe.
 - [YAMM](https://yamm.com/) ($) - Mail merge for Gmail, allowing you to send mass emails with Gmail, ensuring delivery to the primary inbox. Track results in real-time directly from Google Sheets.
+- [BuyerNova Cold Email Deliverability Checker](https://buyernova.com/tools/cold-email-deliverability-checker) - Free, no-login web tool to check domain SPF, DKIM, DMARC, MX, and BIMI DNS records for email deliverability.
 
 #### Disposable Email
 
