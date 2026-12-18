@@ -389,6 +389,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Tongue-Twister](https://tongue-twister.net/) - World's largest collection of tongue twisters with 3660 entries in 118 languages
 - [OLAC (Open Language Archives Community)](http://olac.ldc.upenn.edu/) - An international network of institutions and individuals working to create a global virtual library of language resources, focusing on digital archiving practices and providing interoperable repositories for accessing linguistic data.
 - [US Dictionary](https://usdictionary.com/) - Word meanings, synonyms, and usage examples provided for American English terms.
+- [Japanese Tea Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder) - Interactive 85-term Japanese kanji and packaging reference for decoding real tea tins and bottles (prefectures, cultivars, harvest flushes, steaming levels, and Reiwa era dates), paired with a free daily 5-tin kanji quiz.
 
 ### Grammar
 
