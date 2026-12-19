@@ -433,6 +433,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Welcome to My Garden](https://welcometomygarden.org/) - A non-profit network offering free camping spots in private gardens for slow travelers.
 - [Warmshowers](https://www.warmshowers.org/) - A community of bicycle tourists and hosts supporting them during their journeys.
 - [Slowby](https://www.slowby.travel/) - A platform offering highly-curated slow travel trips for a unique travel experience.
+- [NomadicWade Travel Tools](https://nomadicwade.com/tools) - Free browser tools for trip planning, including a visa checker, digital nomad visa finder, cost calculator, packing list, plug and voltage lookup, tipping guide and tap water check.
 
 ### Globetrotting
 
