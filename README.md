@@ -721,6 +721,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [About.me](https://about.me/) - Platform for freelancers and entrepreneurs to grow their audience and attract clients.
 - [Rejected.us](https://rejected.us/) - Read and share stories of job rejections.
 - [Tech Interview Handbook](https://www.techinterviewhandbook.org/) - Free curated interview preparation materials.
+- [JobList.io](https://joblist.io/) - Network of 12 niche job boards (engineering, data, cybersecurity, product, design, finance, sales, marketing, HR, support) with 22,000+ live openings and quarterly salary reports.
 
 ### Remote Jobs
 
