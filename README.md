@@ -554,6 +554,8 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Rainy Mood](https://rainymood.com/) - Enjoy the soothing sounds of rain for relaxation, sleep, and study.
 - [I Miss the Office](https://imisstheoffice.eu/) - An office noise generator providing the ambient sounds of modern office life to help recreate the office atmosphere while working from home.
 
+- [Soundboard Room](https://soundboardroom.online/) - Free online soundboard with 129 sounds, custom hotkeys and shareable live rooms for tabletop games and calls, no sign-up.
+
 ### Music Theory
 
 - [Teoria](https://www.teoria.com/)
