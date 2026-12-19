@@ -2151,3 +2151,4 @@ This work is licensed under a [Creative Commons Attribution 4.0 International](h
 **How to credit:**
 
 - You must add a link to this [GitHub main page](https://github.com/atakanaltok/awesome-useful-websites) in a relevant section visible to the user.
+- [Duplicate Line Remover — Duplicate Line Remover | Line Counter](https://linecounter.org/tools/duplicate-line-remover) - Free online duplicate line remover. Remove duplicate lines instantly with color-coded highlighting, duplicate analysis report, fuzzy matchin
