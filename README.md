@@ -337,6 +337,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Remove image backgrounds online for free](https://free-background-remover.com) - AI background remover that runs entirely in the browser, no upload, no sign-up, no watermark.
 - [Remove Audio (free tool)](https://remove-audio.com) - Strip the audio track from any video right in your browser. Runs locally with FFmpeg.wasm, no uploads, no signup, no watermark.
 
+- [UMD SVG to PNG Converter](https://umd.designoasisco.com/tools/svg-to-png) - Free SVG to PNG converter that runs locally in the browser, with no uploads, accounts, or sign-up required.
 ### Data Entry
 
 - [XLSXForm](https://xlsxform.com/) - Build forms and store all data entry in .xlsx file format.
