@@ -232,6 +232,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Speaking Time Calculator](https://speakingtimecalculator.org) – A free online tool to estimate speaking or presentation time from text using adjustable speaking speed (WPM).
 - [Focus Game](https://focus-game.org) - A lightweight browser-based focus training game for improving concentration through short interactive sessions.
 - [Schulte Table](https://schulte-table.org) - A web-based Schulte table tool for training visual attention, peripheral vision, and speed reading.
+- [MasterKey Free Tools](https://masterkeydigital.github.io/masterkey-tools/) - Free browser-based calculators for subscription costs, freelance rates, emergency funds, seller margins, Airbnb profit, estate splits, contractor bids and SaaS runway, plus an SVG icon colorizer.
 
 ### White Board
 
