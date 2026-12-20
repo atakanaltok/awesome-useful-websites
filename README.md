@@ -2151,3 +2151,4 @@ This work is licensed under a [Creative Commons Attribution 4.0 International](h
 **How to credit:**
 
 - You must add a link to this [GitHub main page](https://github.com/atakanaltok/awesome-useful-websites) in a relevant section visible to the user.
+- [Sand Calculator Cubic Feet — Sand Calculator - Cubic Feet | How Much Sand Do I Need?](https://cubictofeetcalculator.cc/sand-calculator-cubic-feet/) - Calculate sand volume in cubic feet, cubic yards, tons, and bags for pavers, sandboxes, masonry, fill, and landscaping.
