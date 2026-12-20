@@ -686,6 +686,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [FIGR](https://www.figr.app/) - Google Docs + Calculator = Personal finances
 - [LiveFortunately](https://app.livefortunately.com/) - Plan for a better financial future. Create a complete financial plan to make the most of your money.
 - [KeeperTax](https://www.keepertax.com/ask-an-ai-accountant-2-0) - AI Accountant for getting help and calculating tax-related questions.
+- [KoraKit Lab Calculators](https://lewis4800.github.io/feedgrid-mvp/kits.html) - 15 free browser calculators for small business and personal finance: Etsy fees, 1099 quarterly tax, Airbnb host payout, STR depreciation, construction retainage and SaaS runway. No signup.
 
 ### Patents
 
