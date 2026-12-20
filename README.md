@@ -242,6 +242,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Blank Page](https://blank.page/) - Simple webpage displaying a blank white page.
 - [Kid Pix](https://kidpix.app/) - A bitmap drawing program designed for children, offering a fun, user-friendly interface for creative and interactive digital artwork.
 - [Krita](https://krita.org/en/) - Free, open-source digital painting software designed for artists, offering advanced tools for illustration, concept art, and texture painting.
+- [DrawMini](https://drawmini.com) - Paint 11 layout in the browser for people without Windows, free, no account, no AI.
 
 ### Mind Map / Note Taking
 
