@@ -982,6 +982,8 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Online Math School](https://onlinemschool.com/math/assistance/) - Platform providing math assistance with various calculators and resources.
 - [Percentage Calculator](https://www.percentofpercentcalculator.com) - A simple, interactive tool for calculating percentages quickly and accurately.
 
+- [HomeCostCalcPro](https://homecostcalcpro.com) - 24 free home cost calculators for drywall, paint, flooring, tile, concrete, roofing, HVAC, and kitchen and bathroom remodels.
+
 ### MOOC (Massive Open Online Courses)
 
 - [InfoCobuild - Audio Video Courses](http://www.infocobuild.com/education/audio-video-courses/) - Collection of free audio/video lectures for academic courses from colleges and universities around the world. It is well-categorized with academic subjects including biology, chemistry, computer science, economics, electronics and electrical engineering, history, literature, materials science, mathematics, physics, and psychology.
