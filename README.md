@@ -246,6 +246,7 @@ Each website is included only once. Some websites can fall into multiple categor
 ### Mind Map / Note Taking
 
 - [Relanote](https://relanote.com/) - Interlinking your notes to develop a web of thoughts.
+- [ReMynd](https://remyndai.com/) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 - [Bubbl.us](https://bubbl.us/) - Mind Mapping Online.
 - [MindMup](https://www.mindmup.com/) - Free online mind mapping.
 - [Anotepad](https://anotepad.com/) - Online notepad. No login. Download your note as PDF or Word document.
