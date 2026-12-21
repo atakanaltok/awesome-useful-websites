@@ -1679,6 +1679,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Arkenfox User.js](https://github.com/arkenfox/user.js/wiki/4.1-Extensions) - Privacy and security-related browser extensions.
 - [Cookiepedia](https://cookiepedia.co.uk/) - The largest database of pre-categorized cookies and online tracking technologies.
 - [Security Planner](https://securityplanner.consumerreports.org/) - Get customized recommendations to cut down on data collection and prevent hacking.
+- [f*ck data brokers](https://databrokers.dev/) - A free, open-source tool for generating and tracking data-broker deletion and opt-out requests locally.
 - [MyWhisper](https://mywhisper.net/) - A text encryption tool based on AES cryptography.
 - [BeEncrypted](https://beencrypted.com/) - Resources to become more encrypted.
 - [Prism Break](https://prism-break.org/en/all/) - Private and safe alternatives to the most used apps and services.
