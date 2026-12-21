@@ -1297,6 +1297,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Bartosz Ciechanowski Archives](https://ciechanow.ski/archives/) - Collection of articles on design and technology by Bartosz Ciechanowski.
 - [IQS Directory Articles](https://www.iqsdirectory.com/articles/) - Industrial components explained through technical articles and manufacturer insights.
 - [Printable Graph Paper](https://printablegraphpaper.org/) - Printable Graph Paper with various templates
+- [Printable Paper Tools](https://www.printablepaper.online/) - Generate customizable graph paper, dot grids, lined paper, music sheets, and other printable PDF templates.
 
 ### Civil Engineering
 
