@@ -359,6 +359,8 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Dimensions](https://www.dimensions.com/) - Platform offering visual reference designs for dimensions and measurements across various categories.
 - [Repair Clinic](https://www.repairclinic.com/) - Longest-running source for genuine appliance, HVAC, and outdoor power equipment parts in North America, offering expert advice, how-to resources, and support for DIY repairs. Trusted by professionals and homeowners, the site provides high-quality OEM parts and guidance to help users successfully complete their repairs.
 
+- [HomeSizeLab Tools](https://homesizelab.com/tools/) - Free home-sizing calculators for TV viewing distance, rug size, dining layout, ceiling fans and furniture fit.
+
 ## Culture
 
 - [Cultural Atlas](https://culturalatlas.sbs.com.au/) - Educational resource providing comprehensive information on cultural backgrounds.
