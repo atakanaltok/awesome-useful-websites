@@ -856,6 +856,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Color Hunt](https://colorhunt.co/) - Discover hand-picked color palettes.
 - [Coolors](https://coolors.co/) - Color scheme generator and palette creation tool, allowing users to explore, create, and share color combinations for design projects.
 - [Colors.lol](https://colors.lol/) - Website offering a simple interface for generating color palettes, with options for saving and exporting them for use in digital design.
+- [Hex Opacity Calculator](https://z-ax.com/hexcolor/hex-opacity-calculator/) - Converts a color and an opacity percentage into an 8-digit HEX code (#RRGGBBAA) and rgba(), with a 0 to 100 percent alpha table and a note on Android's #AARRGGBB order.
 
 #### Fonts
 
