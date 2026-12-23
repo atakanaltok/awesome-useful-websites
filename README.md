@@ -304,6 +304,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Keybase](https://keybase.io/) - End-to-end encrypted secure messaging and file-sharing.
 - [MediaFire](https://www.mediafire.com/) - File storage and sharing platform (with subscription options).
 - [Zippyshare](https://www.zippyshare.com/) - File-sharing service with no sign-up required, no download limits, free, and unlimited disk space.
+- [CompressPDF.dev](https://compresspdf.dev/) - Compress PDF files directly in the browser with no sign-up required.
 
 ### Visual
 
@@ -336,6 +337,8 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Photopea](https://photopea.com/) - Free online photo editor similar to Photoshop.
 - [Remove image backgrounds online for free](https://free-background-remover.com) - AI background remover that runs entirely in the browser, no upload, no sign-up, no watermark.
 - [Remove Audio (free tool)](https://remove-audio.com) - Strip the audio track from any video right in your browser. Runs locally with FFmpeg.wasm, no uploads, no signup, no watermark.
+- [BackgroundRemover.dev](https://backgroundremover.dev/) - Remove image backgrounds automatically in the browser for free.
+- [ImageCompressor.dev](https://imagecompressor.dev/) - Compress PNG, JPG, and WebP images directly in the browser.
 
 ### Data Entry
 
