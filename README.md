@@ -297,6 +297,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [This vs That](https://thisvsthat.io/) - Type in two things to compare them to each other.
 - [Secure Messaging Apps Comparison](https://www.securemessagingapps.com/) - A comparison platform for secure messaging apps.
 - [RTINGS](https://www.rtings.com/) - Provides in-depth reviews and comparisons of audio and visual equipment, including TVs, monitors, headphones, and soundbars, with detailed testing and ratings.
+- [Sizelane](https://sizelane.com/) - Compare official shoe size charts across 112 brands in US, UK, EU, JP and mm, with width guides (B, D, 2E, 4E).
 
 ### File
 
