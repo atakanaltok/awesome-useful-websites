@@ -232,7 +232,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Speaking Time Calculator](https://speakingtimecalculator.org) – A free online tool to estimate speaking or presentation time from text using adjustable speaking speed (WPM).
 - [Focus Game](https://focus-game.org) - A lightweight browser-based focus training game for improving concentration through short interactive sessions.
 - [Schulte Table](https://schulte-table.org) - A web-based Schulte table tool for training visual attention, peripheral vision, and speed reading.
-- [号通查 (HaoTongCha)](https://524900.xyz/) - Chinese phone-number two-factor verification: checks whether a name matches a mobile number and whether a legal representative matches a contact number (Chinese site).
+- [号通查 (HaoTongCha)](https://524900.xyz/) - A pre-submission check tool for phone-number two-factor and legal-representative number verification: checks the format of names, mobile numbers, and legal-representative verification details and provides verification guidance (Chinese site).
 
 ### White Board
 
