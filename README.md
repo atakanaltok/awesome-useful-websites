@@ -340,6 +340,8 @@ Each website is included only once. Some websites can fall into multiple categor
 ### Data Entry
 
 - [XLSXForm](https://xlsxform.com/) - Build forms and store all data entry in .xlsx file format.
+- [DeviceUtils](https://deviceutils.com/) - 24 free, zero-tracking, client-side browser tools to test monitors, mice, keyboards, microphones, webcams, and speakers.
+
 
 ## DIY
 
