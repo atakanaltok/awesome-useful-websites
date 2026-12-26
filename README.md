@@ -304,6 +304,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Keybase](https://keybase.io/) - End-to-end encrypted secure messaging and file-sharing.
 - [MediaFire](https://www.mediafire.com/) - File storage and sharing platform (with subscription options).
 - [Zippyshare](https://www.zippyshare.com/) - File-sharing service with no sign-up required, no download limits, free, and unlimited disk space.
+- [PaperTape](https://papertape.org) - Free browser-local PDF, document, AI/plagiarism, C2PA metadata & WhatsApp chat tools running 100% in client RAM with zero uploads and no sign-up.
 
 ### Visual
 
