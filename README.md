@@ -232,6 +232,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Speaking Time Calculator](https://speakingtimecalculator.org) – A free online tool to estimate speaking or presentation time from text using adjustable speaking speed (WPM).
 - [Focus Game](https://focus-game.org) - A lightweight browser-based focus training game for improving concentration through short interactive sessions.
 - [Schulte Table](https://schulte-table.org) - A web-based Schulte table tool for training visual attention, peripheral vision, and speed reading.
+- [Friend Advent Calendar](https://friendadventcalendar.app/) - Free, no-account advent calendar starting the day you make it (Dec 1-18 runs to Dec 25; Dec 19-Jan 5 runs to Jan 5) where friends seal 280-character notes you open one per day.
 
 ### White Board
 
