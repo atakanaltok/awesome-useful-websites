@@ -531,6 +531,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [ASMR Microphones](https://asmrmicrophones.com) - Reviews, comparisons, and expert opinions on various ASMR microphones are provided to help users select the most suitable equipment.
 - [Omnichord Online](https://www.omnichordonline.com) - It is an online simulator for the classic instrument **Omnichord OM-27**. You can play it anytime for free in your PC or mobile browser, enjoying its authentic sound and the joy of creation.
 - [Tonalux](https://tonalux.org/) - Browser-based audio production platform with spectrum analyzer, media converter, plugin comparer and curated plugin deals. No account required.
+- [Chroma Audio Mix Doctor](https://haidood.github.io/chroma-release/tools/mix-doctor/) - Free browser-based audio mix analyzer for WAV, MP3, OGG, and FLAC measuring ITU-R BS.1770 LUFS, 4x True Peak, Crest Factor, and sub-bass phase correlation locally with zero uploads or signup.
 
 ### Find Music
 
