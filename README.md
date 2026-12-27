@@ -336,6 +336,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Photopea](https://photopea.com/) - Free online photo editor similar to Photoshop.
 - [Remove image backgrounds online for free](https://free-background-remover.com) - AI background remover that runs entirely in the browser, no upload, no sign-up, no watermark.
 - [Remove Audio (free tool)](https://remove-audio.com) - Strip the audio track from any video right in your browser. Runs locally with FFmpeg.wasm, no uploads, no signup, no watermark.
+- [AnimCut](https://animcut.com/) - Browser-based animated explainer video studio with 13 vector engines (3D map routes, bar chart races, stick figures, green-screen number counters) and free unlimited 1080p MP4/WebM export with no watermark or signup.
 
 ### Data Entry
 
