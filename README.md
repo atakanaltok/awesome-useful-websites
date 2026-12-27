@@ -1605,6 +1605,7 @@ Each website is included only once. Some websites can fall into multiple categor
 #### Games
 
 - [Bento Blocks Game](https://www.bentoblocksgame.com/) - Arrange ingredients in the bento box
+- [VentNow](https://ventnow.top/) - Free zero-signup virtual rage room with 54 instant-play browser physics smash and tactile stress-relief toys.
 
 ##### Pokemon
 
