@@ -964,6 +964,7 @@ Each website is included only once. Some websites can fall into multiple categor
 
 ### Studying
 
+- [Quizoly: European capital cities](https://quizoly.com/en/quiz/capital-cities-europe) - Practice European capitals with 30 questions and checkable answers; no account required for this quiz.
 - [Bartleby](https://www.bartleby.com/) - A platform to search for textbooks, step-by-step explanations to homework questions, and more.
 - [Chegg](https://www.chegg.com/) ($) - A service offering 24/7 course help, including textbook solutions and expert Q&A.
 - [Chegg Flashcards](https://www.chegg.com/flashcards) (@) - Study with flashcards created by students and experts for various courses.
