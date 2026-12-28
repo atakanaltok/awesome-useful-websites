@@ -330,6 +330,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [3D GIF Maker](https://www.3dgifmaker.com/) - Create 3D GIFs easily from your images.
 - [EZGIF](https://ezgif.com/) - Online GIF maker and image editor for creating and editing GIFs.
 - [PimEyes](https://pimeyes.com/en) - Facial recognition search engine and reverse image search for finding images containing a specific person.
+- [PhotoToLaser](https://www.phototolaser.com/) - Free browser-local tool that prepares photos for laser engraving with 1-bit Jarvis dithering and true 16-bit 3D depth maps without uploading your images.
 - [Visual Illusions](https://sites.socsci.uci.edu/~ddhoff/illusions.html) - Collection of visual illusions and demonstrations.
 - [ByClickDownloader](https://www.byclickdownloader.com/) - Backup videos from various sites in HD, MP3, MP4, AVI, and other formats using their software.
 - [Reanimate](https://reanimate.github.io/) - Build declarative animations with SVG and Haskell.
