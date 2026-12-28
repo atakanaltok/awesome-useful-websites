@@ -377,7 +377,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Escape Room Tips](https://escaperoomtips.com/) - Tips, tricks, and puzzles for escape rooms
 
 ## Language
-
+- [Petit à Petit French](https://petit-a-petit-french.pages.dev/) - Free printable beginner French booklet for families, with optional paid French-English children’s ebooks.
 - [YouGlish](https://youglish.com/) - Use YouTube to improve your English pronunciation.
 - [Voscreen](https://www.voscreen.com/) - Platform providing video snippets of English sentences; test your understanding by choosing paraphrased sentences.
 - [News in Levels](https://www.newsinlevels.com/) - World news tailored for students of English.
