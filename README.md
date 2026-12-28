@@ -1700,6 +1700,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [OneTimeSecret](https://onetimesecret.com/) - Platform for sharing a password, secret message or private link securely with one-time links.
 - [MetaDefender](https://metadefender.opswat.com/) - Online tool for scanning and analyzing files for security threats, providing detailed reports on potential risks.
 - [FotoForensics](https://fotoforensics.com/) - Online tool for analyzing and verifying digital images, providing forensic tools to detect alterations and edits in photos.
+- [TokWrapped](https://tokwrapped.app/is-tiktok-wrapped-safe) - 100% browser-local, zero-upload TikTok Wrapped 2026 data export analyzer (JSON, TXT, ZIP) with DevTools offline verification and no login required.
 
 ### Cryptography
 
