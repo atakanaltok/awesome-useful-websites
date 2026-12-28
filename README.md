@@ -337,6 +337,8 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Remove image backgrounds online for free](https://free-background-remover.com) - AI background remover that runs entirely in the browser, no upload, no sign-up, no watermark.
 - [Remove Audio (free tool)](https://remove-audio.com) - Strip the audio track from any video right in your browser. Runs locally with FFmpeg.wasm, no uploads, no signup, no watermark.
 
+- [Seeli URL to Video](https://seeli.ai/url-to-video) - Turn any live webpage URL or screenshots into a 1080×1920 9:16 promo video or 6-slide carousel locally in the browser, with no signup or watermark.
+
 ### Data Entry
 
 - [XLSXForm](https://xlsxform.com/) - Build forms and store all data entry in .xlsx file format.
