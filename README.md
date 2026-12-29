@@ -389,6 +389,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Tongue-Twister](https://tongue-twister.net/) - World's largest collection of tongue twisters with 3660 entries in 118 languages
 - [OLAC (Open Language Archives Community)](http://olac.ldc.upenn.edu/) - An international network of institutions and individuals working to create a global virtual library of language resources, focusing on digital archiving practices and providing interoperable repositories for accessing linguistic data.
 - [US Dictionary](https://usdictionary.com/) - Word meanings, synonyms, and usage examples provided for American English terms.
+- [Wherele](https://wherele.com/) - Free, zero-login accent and geography game across 100+ world languages and regional accents with original-language transcripts and cultural clues.
 
 ### Grammar
 
@@ -439,6 +440,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Random Street View](https://randomstreetview.com/) - Explore streets from around the world without leaving home.
 - [Virtual Vacation](https://virtualvacation.us/) - Take a virtual tour around the globe from the comfort of your home.
 - [MapCrunch](https://www.mapcrunch.com/) - Experience the world through Google Street View by teleporting to random locations.
+- [Walk and Guess](https://walkandguess.com/) - Free, zero-login 3D city-guessing browser game to stroll through hundreds of historic world cities across 180+ countries with live weather.
 
 ### Time
 
