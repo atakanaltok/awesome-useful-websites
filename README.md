@@ -1605,6 +1605,7 @@ Each website is included only once. Some websites can fall into multiple categor
 #### Games
 
 - [Bento Blocks Game](https://www.bentoblocksgame.com/) - Arrange ingredients in the bento box
+- [Eyebrow Simulator Game](https://eyebrowsimulatorgame.com/) - Free, ad-free browser ASMR eyebrow shaping game with 4 tactile grooming tools, Web Audio sound effects, and 100% zero-upload local photo brow try-on.
 
 ##### Pokemon
 
