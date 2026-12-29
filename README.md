@@ -469,6 +469,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [MuscleWiki](https://musclewiki.com/) - Platform to learn about your body and muscles.
 - [Just a Minute](https://jinay.dev/just-a-minute/) - Test your chronoception (sense of passing time) in one minute.
 - [FutureMe](https://www.futureme.org/) - Platform to write a letter to your future self.
+- [Starhall Tarot](https://starhalltarot.com) - Ad-free 1909 Rider-Waite-Smith tarot reflection platform with instant zero-signup yes/no draws, a 3,003-pair card combination calculator, and a 2027 birth-card calculator.
 - [Strobe.Cool](https://strobe.cool/) - Create visual stimuli using strobe effects.
 - [UnTools](https://untools.co/) - Collection of thinking tools and frameworks to assist in problem-solving, decision-making, and understanding systems.
 - [Puzzle Loop](https://www.puzzle-loop.com/) - Platform offering logic puzzles with simple rules and challenging solutions.
