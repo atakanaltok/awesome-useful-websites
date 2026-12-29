@@ -313,10 +313,12 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Designify](https://www.designify.com/) ($) - Create AI-powered designs by automatically removing backgrounds, enhancing colors, adjusting smart shadows, and more.
 - [PfpMaker](https://pfpmaker.com/) - Make profile pictures from any photo.
 - [JPEG-Optimizer](https://jpeg-optimizer.com/) - Free online tool for resizing and compressing digital photos and images.
+- [ImageGauge](https://imagegauge.com/) - Check image dimensions, DPI/PPI and print size online.
 - [Extract.pics](https://extract.pics/) - Extract images from any public website using a virtual browser.
 - [Generated.Photos](https://generated.photos/) - Unique, worry-free (AI-generated), free to download model photos.
 - [Zoom.it](https://zoom.it/) - Create high-resolution, zoomable images.
 - [VectorMagic](https://vectormagic.com/) - Convert bitmaps (JPG, PNG, GIF) to vectors (PDF, SVG, EPS).
+- [PNGtoPPT](https://pngtoppt.com/) - Convert PNG and other images to editable PowerPoint (PPTX) slides online.
 - [Screenshot.Guru](https://screenshot.guru/) - Take high-resolution screen captures of websites and tweets.
 - [Stolen Camera Finder](https://www.stolencamerafinder.com/) - Use the serial number stored in your photos to search the web for other photos taken with the same camera.
 - [Ribbet](https://www.ribbet.com/) - Photo editing tools.
@@ -332,6 +334,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [PimEyes](https://pimeyes.com/en) - Facial recognition search engine and reverse image search for finding images containing a specific person.
 - [Visual Illusions](https://sites.socsci.uci.edu/~ddhoff/illusions.html) - Collection of visual illusions and demonstrations.
 - [ByClickDownloader](https://www.byclickdownloader.com/) - Backup videos from various sites in HD, MP3, MP4, AVI, and other formats using their software.
+- [MP4toSRT](https://mp4tosrt.com/) - Convert MP4 videos to SRT subtitles online.
 - [Reanimate](https://reanimate.github.io/) - Build declarative animations with SVG and Haskell.
 - [Photopea](https://photopea.com/) - Free online photo editor similar to Photoshop.
 - [Remove image backgrounds online for free](https://free-background-remover.com) - AI background remover that runs entirely in the browser, no upload, no sign-up, no watermark.
@@ -353,6 +356,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [JScreenFix](https://www.jscreenfix.com/) - Pixel fixing algorithm for repairing defective pixels, particularly effective for stuck pixels. No installation required, and it's free.
 - [Donkey Car](https://www.donkeycar.com/) - Open-source DIY self-driving platform for small-scale cars. It combines an RC car with a Raspberry Pi and is powered by Python (tornado, keras, tensorflow, opencv, etc.).
 - [Instructables](https://www.instructables.com/) - A platform for discovering and sharing DIY projects.
+- [CrochetGridLab](https://crochetgridlab.com/) - Create crochet pixel-grid charts and patterns online.
 - [iFixit](https://www.ifixit.com/) - Provides free repair guides and manuals for a wide variety of electronics, appliances, and other products, empowering users to fix items themselves, contributed by the community.
 - [Fix It Club](https://fixitclub.com/) - Save money on home repairs with helpful guides.
 - [BookCrossing](https://bookcrossing.com/) - Release your books "into the wild" for strangers to find or perform a "controlled release" to another BookCrossing member, and track their journey via journal entries from around the world.
@@ -625,6 +629,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Tweepsmap](https://tweepsmap.com/) - AI-driven Twitter analytics and management tool.
 - [Shadowban Checker](https://shadowban.yuzurisa.com/) - Tool to check whether a username is shadowbanned on Twitter.
 - [Twitter Name Generator](https://twitternamegenerator.com/) - Free online tool to generate pretty nicknames for Twitter.
+- [NickMint](https://nickmint.com/) - Generate gaming nicknames and usernames online.
 - [Thread Hunt](https://threadhunt.xyz/) - Platform for discovering quality Twitter threads.
 - [Small World](https://smallworld.kiwi/signin) - Utilizes the location from your Twitter profile to find nearby friends.
 - [Murmel](https://murmel.social/top) - Curates the latest thought-provoking stories from across the Twitterverse.
@@ -686,6 +691,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [FIGR](https://www.figr.app/) - Google Docs + Calculator = Personal finances
 - [LiveFortunately](https://app.livefortunately.com/) - Plan for a better financial future. Create a complete financial plan to make the most of your money.
 - [KeeperTax](https://www.keepertax.com/ask-an-ai-accountant-2-0) - AI Accountant for getting help and calculating tax-related questions.
+- [SellerProfitForge](https://sellerprofitforge.com/) - Calculate e-commerce seller profit, 
 
 ### Patents
 
