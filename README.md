@@ -616,6 +616,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [LexiCap](https://karpathy.ai/lexicap/) - Transcripts for Lex Fridman's podcast episodes.
 - [Brett Hall's TokCast Transcripts](https://www.aniketvartak.com/html/hall-index.html) - Transcripts for Brett Hall's TokCast podcast.
 - [Thumbly](https://thumbly.ai/) - Turn your script into attention-grabbing thumbnails that can increase your YouTube views.
+- [Marly Studio](https://marly.studio/) - Browser tool that turns long videos and stream recordings into captioned vertical clips (1h/week free without signup, watermarked).
 
 ### X / Twitter
 
