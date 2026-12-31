@@ -480,10 +480,12 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Sleep Calculator App](https://sleepcalculatorapp.com/) - Find Your Ideal Sleep and Wake Time.
 - [Sleep Cyclecalc App](http://sleepcyclecalcapp.com/) - Find Your Best Sleep Schedule
 - [Sleep Time Calculator](https://www.sleeptimecalculator.org/) - Find Your Perfect Sleep Time
+- [Get Sleep Calculator](https://getsleepcalculator.com/) - Free bedtime, wake-up, nap and sleep-debt calculators based on typical 90-minute sleep cycles.
 
 ### Air Quality
 
-- [Air Quality Index (European Environment Agency)](http://airindex.eea.europa.eu/) - Provides real-time air quality data across Europe, featuring an interactive map that visualizes air pollution levels and their impact on public health.
+- [Air Quality Index (European Environment Agency)](http://airindex.eea.europa.eu/) - Provides real-time air quality data
+across Europe, featuring an interactive map that visualizes air pollution levels and their impact on public health.
 - [Berkeley Earth](http://berkeleyearth.org/) - A non-profit organization focused on providing accurate and comprehensive data on air quality and climate, with tools for visualizing environmental data globally.
 - [World Air Quality Index](https://waqi.info/) - Offers real-time air quality information from around the world, providing an interactive map and detailed data on pollution levels and their effects on health.
 - [IQAir](https://www.iqair.com/) - Operates the world’s largest free real-time air quality monitoring platform, providing critical data to individuals, researchers, and governments to monitor and address air pollution, ultimately helping to protect global public health.
