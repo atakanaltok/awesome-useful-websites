@@ -495,6 +495,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Just the Recipe](https://www.justtherecipe.com/) - Platform that provides direct instructions from any recipe site without ads and pop-ups.
 - [Two Peas and Their Pod](https://www.twopeasandtheirpod.com/) - Recipe site offering a variety of recipes.
 - [HelloFresh](https://www.hellofresh.com/) - Meal kit delivery service where users can choose recipes, and HelloFresh delivers the ingredients straight to their door.
+- [SipCalcs](https://sipcalcs.com/) - Calculate calories, sugar, caffeine and macros for customised Starbucks drinks and food.
 
 ### Lawn/Yard care
 
