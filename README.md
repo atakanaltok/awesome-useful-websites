@@ -721,6 +721,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [About.me](https://about.me/) - Platform for freelancers and entrepreneurs to grow their audience and attract clients.
 - [Rejected.us](https://rejected.us/) - Read and share stories of job rejections.
 - [Tech Interview Handbook](https://www.techinterviewhandbook.org/) - Free curated interview preparation materials.
+- [Remoet](https://www.remoet.dev/) - Tech jobs from companies' own careers pages, rechecked daily, with tech stack and remote filters.
 
 ### Remote Jobs
 
