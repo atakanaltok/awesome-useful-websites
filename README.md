@@ -350,6 +350,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [WonderHowTo](https://www.wonderhowto.com/) - Learn how to do almost anything with instructional videos and step-by-step guides.
 - [Dummies](https://www.dummies.com/) - A series of instructional/reference books.
 - [DoItYourself](https://www.doityourself.com/) - Resources for DIY projects and home improvement.
+- [PanelCutList](https://panelcutlist.com/) - Free, browser-local 2D plywood cut list optimizer with saw kerf, grain locks, Excel/CSV paste & import, and a numbered step-by-step cut order. No account or uploads.
 - [JScreenFix](https://www.jscreenfix.com/) - Pixel fixing algorithm for repairing defective pixels, particularly effective for stuck pixels. No installation required, and it's free.
 - [Donkey Car](https://www.donkeycar.com/) - Open-source DIY self-driving platform for small-scale cars. It combines an RC car with a Raspberry Pi and is powered by Python (tornado, keras, tensorflow, opencv, etc.).
 - [Instructables](https://www.instructables.com/) - A platform for discovering and sharing DIY projects.
