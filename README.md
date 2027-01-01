@@ -233,6 +233,8 @@ Each website is included only once. Some websites can fall into multiple categor
 - [Focus Game](https://focus-game.org) - A lightweight browser-based focus training game for improving concentration through short interactive sessions.
 - [Schulte Table](https://schulte-table.org) - A web-based Schulte table tool for training visual attention, peripheral vision, and speed reading.
 
+- [BoringToolsKit](https://boringtoolskit.com/) - 1,003 free browser calculators and converters for finance, health, home and units, with the formula shown and no signup.
+
 ### White Board
 
 - [TypeHere](https://typehere.co/) - Blank website where you can only type.
