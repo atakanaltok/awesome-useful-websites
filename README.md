@@ -215,6 +215,7 @@ Each website is included only once. Some websites can fall into multiple categor
 
 - [5000Best Tools](https://5000best.com/tools/) - 5000 tools.
 - [10015.io](https://10015.io/) - Free all-in-one toolbox for various tasks.
+- [FreeKitHub](https://freekithub.com/) - 81 free browser-local tools across 11 categories (image, PDF, developer, data, text, color, math, network, date, screen, password) in 18 languages with no signup or file upload.
 - [UnTools](https://untools.co/) - Collection of thinking tools and frameworks.
 - [TimeTravel Memento](https://timetravel.mementoweb.org/) - Find Mementos in Internet Archive, Archive-It, British Library, archive.today, GitHub, and more.
 - [discu.eu](https://discu.eu/) - Keep up with the topics you care about through weekly newsletter, social & bots, browser extensions, bookmarklet.
