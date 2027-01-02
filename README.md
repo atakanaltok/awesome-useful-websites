@@ -919,6 +919,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [WallpaperFlare](https://www.wallpaperflare.com/search?wallpaper=vertical) - Website offering high-resolution vertical wallpapers.
 - [Positron Dream](https://www.positrondream.com/wallpapers-all) - Collection of abstract wallpapers available for download.
 - [KPopDemonHuntersWallpaper](https://kpopdemonhunterswallpaper.com/) - KPop Demon Hunters Wallpaper - Free HD Wallpapers Download.
+- [TERRA](https://meloza.app/) - Interactive 3D globe and map for discovering nature phone wallpapers across 162 destinations, with lock-screen preview and a free sample download (paid packs are one-time purchases).
 
 ## Art
 
