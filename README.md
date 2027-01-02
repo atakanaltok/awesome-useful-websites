@@ -819,6 +819,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [IFTTT](https://ifttt.com/) - Automate your favorite apps and devices quickly and easily, making them work together in new and powerful ways.
 - [Franz](https://meetfranz.com/) - Manage all your messaging apps like WhatsApp, Facebook Messenger, Slack, Telegram, and more in one platform.
 - [Google Remote Desktop](https://remotedesktop.google.com/) - Remotely connect with your home or work computer, or share your screen with others.
+- [FineDot](https://finedot.app/) ($) - Native Apple Silicon Mac-to-Mac remote desktop with 4:2:2 10-bit text clarity, up to 120 Hz scrolling, native IME, and direct LAN/Tailscale connections without cloud relays or accounts.
 - [RecWide](https://www.recwide.com/) - Screen and webcam recorder. Free, online (No download required).
 - [1,000 True Fans](https://kk.org/thetechnium/1000-true-fans/) - The concept of cultivating 1,000 true fans for sustainable creative success.
 - [Alias](https://alias.co/) - Stay up to date with the best of the bests.
