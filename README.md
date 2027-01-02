@@ -1167,6 +1167,7 @@ Each website is included only once. Some websites can fall into multiple categor
 ### Social Sciences
 
 - [Temple Manifold - All Projects](https://temple.manifoldapp.org/projects/all) - A collection of great resources on various social sciences.
+- [mytype.review — Facial Attraction Statistics](https://mytype.review/attraction-type-statistics) - Open CC0 1.0 facial-attraction preference statistics dataset (25,752 anonymous exposures across 1,996 synthetic adult portraits, 43 traits with 95% Wilson CIs, downloadable CSV/JSON) paired with peer-reviewed NCBI PubMed evidence tables.
 
 ### History
 
