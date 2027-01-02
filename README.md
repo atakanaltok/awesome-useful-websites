@@ -560,6 +560,7 @@ Each website is included only once. Some websites can fall into multiple categor
 - [MusicTheory.net](https://www.musictheory.net/)
 - [All About Music Theory](https://www.allaboutmusictheory.com/) - Piano keyboard, Music notation, Major scale
 - [Studio Guru - Note Frequency Chart](https://studioguru.co/producer-tools/note-frequency-chart/)
+- [TempoVela Circle of Fifths & Key Finder](https://moretea-lab.tech/tools/circle-of-fifths-key-finder/) - Free interactive browser tool for key signatures, diatonic chords, relative minors, and Web Audio playback (no signup, no ads).
 
 #### Rhyme
 
