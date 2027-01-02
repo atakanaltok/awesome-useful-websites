@@ -1823,6 +1823,7 @@ Each website is included only once. Some websites can fall into multiple categor
 
 - [OlderGeeks](https://oldergeeks.com/) - Ad-free software download site supported by donations, providing a hassle-free experience.
 - [AlternativeTo](https://alternativeto.net/) - Discover the best alternatives to popular software based on user recommendations.
+- [Damn Fine Apps](https://damnfineapps.com/alternatives) - Find indie alternatives to popular Mac and iPhone apps and compare prices, features and what you give up by switching.
 - [Open Source Alternative](https://www.opensourcealternative.to/) - Platform providing open-source alternatives to proprietary software.
 - [Dark Mode List](https://darkmodelist.com/) - List of 300 apps that support dark mode.
 - [LocalStack](https://localstack.cloud/) - Develop and test cloud and serverless apps offline.
